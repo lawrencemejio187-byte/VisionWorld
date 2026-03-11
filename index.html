@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VisionWorld – Explore the Future</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#1e293b;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    cursor:pointer;
+}
+
+nav ul li:hover{
+    color:#38bdf8;
+}
+
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#38bdf8;
+    color:black;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:white;
+}
+
+
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:50px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#334155;
+}
+
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+    margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">VisionWorld</div>
+
+<ul>
+<li>Home</li>
+<li>About</li>
+<li>Explore</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<h1>Welcome to VisionWorld</h1>
+<p>Explore ideas, creativity, and the future of digital innovation.</p>
+
+<button onclick="welcome()">Start Exploring</button>
+
+</section>
+
+<section class="features">
+
+<div class="card">
+<h3>Innovation</h3>
+<p>Discover new ideas and modern technology shaping our future.</p>
+</div>
+
+<div class="card">
+<h3>Knowledge</h3>
+<p>Learn about science, creativity, and digital development.</p>
+</div>
+
+<div class="card">
+<h3>Community</h3>
+<p>Connect with people who share ideas and inspiration.</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 VisionWorld. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+function welcome(){
+alert("Welcome to VisionWorld! Start exploring the future.");
+}
+
+</script>
+
+</body>
+</html>
